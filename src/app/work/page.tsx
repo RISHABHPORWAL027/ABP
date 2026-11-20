@@ -301,7 +301,7 @@ export default function WorkPage() {
             <ScrollReveal direction="up">
               {/* Main Headline */}
               <div className="max-w-5xl mb-6 sm:mb-8">
-                <h1 className="font-playfair font-bold text-3xl sm:text-5xl md:text-6xl lg:text-[76px] xl:text-[93.6px] tracking-[0px] leading-[1.08] sm:leading-[1.04] lg:leading-[85px] xl:leading-[100px] text-white drop-shadow-[0_4px_24px_rgba(0,0,0,0.95)]">
+                <h1 className="font-playfair font-bold text-[clamp(28px,4.8vw,76px)] min-[1440px]:text-[93.6px] tracking-[0px] leading-[1.1] min-[1440px]:leading-[100px] text-white drop-shadow-[0_4px_24px_rgba(0,0,0,0.95)]">
                   Work that turns <br />
                   tracks into{" "}
                   <TypewriterText

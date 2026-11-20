@@ -46,12 +46,6 @@ export const JourneyMorphSliderSection: React.FC = () => {
       {/* Header Block */}
       <div className="max-w-[1380px] mx-auto px-6 md:px-12 relative z-10 mb-10 md:mb-14">
         <div className="max-w-3xl">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/[0.06] border border-white/15 backdrop-blur-md mb-4">
-            <span className="w-2 h-2 rounded-full bg-[#FF0043] animate-pulse" />
-            <span className="font-space font-extrabold text-xs sm:text-sm tracking-[2px] uppercase text-[#FF0043]">
-              THE ABP JOURNEY
-            </span>
-          </div>
 
           <h2 className="font-playfair font-bold text-3xl sm:text-4xl md:text-[42px] lg:text-[46px] xl:text-[56px] 2xl:text-7xl tracking-[0px] leading-[1.1] md:leading-[1.08] lg:leading-[1.06] xl:leading-[1.05] text-white mb-4">
             A Story Of Growth

@@ -26,7 +26,7 @@ export const AboutHeroSection: React.FC<AboutHeroSectionProps> = ({ className = 
               </div>
 
               {/* Main Headline */}
-              <h1 className="font-playfair font-bold text-3xl sm:text-5xl md:text-6xl lg:text-[76px] xl:text-[93.6px] tracking-[0px] leading-[1.08] sm:leading-[1.04] lg:leading-[85px] xl:leading-[100px] text-[#000000] mb-8">
+              <h1 className="font-playfair font-bold text-[clamp(28px,4.8vw,76px)] min-[1440px]:text-[93.6px] tracking-[0px] leading-[1.1] min-[1440px]:leading-[100px] text-[#000000] mb-8">
                 About <br />
                 <TypewriterText
                   words={["All By Play", "Visual Strategy", "Music Campaigns"]}
