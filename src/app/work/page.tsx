@@ -24,6 +24,11 @@ const LiquidGlassCarousel = dynamic(
   { ssr: false, loading: () => <div className="min-h-[400px] w-full" /> }
 );
 
+const Turntable = dynamic(
+  () => import("@/components/ui/turntable").then((mod) => mod.Turntable),
+  { ssr: false, loading: () => <div className="min-h-[500px] w-full" /> }
+);
+
 const DiagonalMarqueeCarousel = dynamic(
   () => import("@/components/ui/great-ui-diagonal-marquee-carousel"),
   { ssr: false, loading: () => <div className="min-h-[500px] w-full" /> }
@@ -129,6 +134,59 @@ export default function WorkPage() {
 
   // Work items mapped for DiscCascadeCarousel and showcase grid
   const campaignWorkItems: (DiscCascadeItem & { youtubeId: string; subtitle: string; category: string; stats: string })[] = [
+    {
+      title: "Alfaaz",
+      subtitle: "Hamza Malik x Zain Zohaib",
+      category: "MUSIC VIDEO",
+      youtubeId: "SKmvOfpwsYs",
+      src: "https://img.youtube.com/vi/SKmvOfpwsYs/maxresdefault.jpg",
+      alt: "Alfaaz Campaign",
+      stats: "Beat Drop Production",
+      labelStyle: "arc",
+      credits: [
+        { label: "ARTIST", value: "Hamza Malik x Zain Zohaib" },
+        { label: "LABEL", value: "Beat Drop Production" },
+        { label: "CAMPAIGN", value: "Music Video Release" },
+      ],
+      reviews: [
+        { source: "YOUTUBE", quote: "11 Minutes on Loop — Official Release", stars: 5 },
+      ],
+    },
+    {
+      title: "Nazar Lagi",
+      subtitle: "Goldie Sohel, Asees Kaur & Noor",
+      category: "MUSIC VIDEO",
+      youtubeId: "GaAhn9brjG0",
+      src: "https://img.youtube.com/vi/GaAhn9brjG0/maxresdefault.jpg",
+      alt: "Nazar Lagi Campaign",
+      stats: "Novice Records",
+      labelStyle: "block",
+      credits: [
+        { label: "ARTIST", value: "Goldie Sohel, Asees Kaur & Noor" },
+        { label: "FEATURING", value: "Akanksha Choudhary" },
+        { label: "LABEL", value: "Novice Records" },
+      ],
+      reviews: [
+        { source: "YOUTUBE", quote: "Official Music Video Release", stars: 5 },
+      ],
+    },
+    {
+      title: "Na Ho Tum",
+      subtitle: "Kalp",
+      category: "SINGLE RELEASE",
+      youtubeId: "ko6a2UFYscg",
+      src: "https://img.youtube.com/vi/ko6a2UFYscg/maxresdefault.jpg",
+      alt: "Na Ho Tum Campaign",
+      stats: "Indie Release",
+      labelStyle: "arc",
+      credits: [
+        { label: "ARTIST", value: "Kalp" },
+        { label: "CAMPAIGN", value: "Single Release Strategy" },
+      ],
+      reviews: [
+        { source: "YOUTUBE MUSIC", quote: "Featured Indie Release", stars: 5 },
+      ],
+    },
     {
       title: "Sajna Ve",
       subtitle: "Prateeksha Srivastava ft. Arjun Deswal",
@@ -350,26 +408,32 @@ export default function WorkPage() {
           />
         </section>
 
-        {/* SPOTIFY FEATURED RELEASES SECTION */}
-        <section className="py-28 sm:py-36 px-6 md:px-12 max-w-[1380px] mx-auto border-t border-white/10">
+        {/* INTERACTIVE TURNTABLE SECTION */}
+        <section className="py-20 sm:py-28 px-6 md:px-12 max-w-[1380px] mx-auto border-t border-white/10">
           <ScrollReveal direction="up">
-            <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12 border-b border-white/10 pb-8">
+            <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10 border-b border-white/10 pb-8">
               <div>
-                <span className="text-[#1ED760] font-space text-xs sm:text-sm font-extrabold tracking-[2px] uppercase block mb-3">
-                  SPOTIFY CAMPAIGNS & STREAMING DRIVES
+                <span className="text-[#FF0043] font-space text-xs sm:text-sm font-extrabold tracking-[2px] uppercase block mb-3">
+                  NOW SPINNING
                 </span>
-                <h2 className="font-playfair font-bold text-3xl sm:text-4xl md:text-[42px] lg:text-[46px] xl:text-[56px] 2xl:text-7xl tracking-[0px] leading-[1.1] md:leading-[1.08] lg:leading-[1.06] xl:leading-[1.05] text-white">
-                  Spotify featured tracks <span className="text-[#1ED760]">.</span>
+                <h2 className="font-playfair font-bold text-3xl sm:text-4xl md:text-[42px] lg:text-[46px] xl:text-[56px] tracking-[0px] leading-[1.1] text-white">
+                  Listen to our latest track <span className="text-[#FF0043]">.</span>
                 </h2>
               </div>
               <p className="text-white/80 max-w-md text-base sm:text-lg font-syne font-normal leading-relaxed tracking-[0px]">
-                Explore our top Spotify-focused campaigns, DSP chartbusters, and viral indie releases built for long-term algorithmic growth.
+                Press START · STOP to spin Alfaaz by Hamza Malik x Zain Zohaib.
               </p>
             </div>
           </ScrollReveal>
-
-          {/* Liquid Glass Refraction Carousel for Spotify Cards */}
-          <LiquidGlassCarousel tracks={spotifyCampaignTracks} />
+          <Turntable
+            brandName="ALL BY PLAY"
+            modelName="ABP-1"
+            artistName="Hamza Malik x Zain Zohaib"
+            trackTitle="Alfaaz"
+            youtubeId="SKmvOfpwsYs"
+            accentColor="#FF0043"
+            backgroundColor="transparent"
+          />
         </section>
 
         {/* RECENT TOP CAMPAIGNS - CASE STUDIES SECTION */}
@@ -490,6 +554,28 @@ export default function WorkPage() {
           </div>
         </div>
       )}
+
+      {/* SPOTIFY FEATURED RELEASES SECTION */}
+      <section className="py-28 sm:py-36 px-6 md:px-12 max-w-[1380px] mx-auto border-t border-white/10">
+        <ScrollReveal direction="up">
+          <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12 border-b border-white/10 pb-8">
+            <div>
+              <span className="text-[#1ED760] font-space text-xs sm:text-sm font-extrabold tracking-[2px] uppercase block mb-3">
+                SPOTIFY CAMPAIGNS & STREAMING DRIVES
+              </span>
+              <h2 className="font-playfair font-bold text-3xl sm:text-4xl md:text-[42px] lg:text-[46px] xl:text-[56px] 2xl:text-7xl tracking-[0px] leading-[1.1] md:leading-[1.08] lg:leading-[1.06] xl:leading-[1.05] text-white">
+                Spotify featured tracks <span className="text-[#1ED760]">.</span>
+              </h2>
+            </div>
+            <p className="text-white/80 max-w-md text-base sm:text-lg font-syne font-normal leading-relaxed tracking-[0px]">
+              Explore our top Spotify-focused campaigns, DSP chartbusters, and viral indie releases built for long-term algorithmic growth.
+            </p>
+          </div>
+        </ScrollReveal>
+
+        {/* Liquid Glass Refraction Carousel for Spotify Cards */}
+        <LiquidGlassCarousel tracks={spotifyCampaignTracks} />
+      </section>
 
       {/* Footer */}
       <Footer />
