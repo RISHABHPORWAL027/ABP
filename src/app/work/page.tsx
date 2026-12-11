@@ -11,6 +11,7 @@ import { X, ArrowDown } from "lucide-react";
 
 import { type SpotifyTrack } from "@/components/ui/spotify-card";
 import type { CardItem } from "@/components/ui/great-ui-diagonal-marquee-carousel";
+import { Gallery4, type Gallery4Item } from "@/components/ui/gallery4";
 import { WorkHeroBackgroundVideo } from "@/components/WorkHeroBackgroundVideo";
 import { STATIC_ARTIST_SIGNS } from "@/lib/artist-signs-data";
 
@@ -469,6 +470,50 @@ export default function WorkPage() {
             />
           </div>
         </section>
+
+        {/* EVENTS HOSTED BY ALL BY PLAY */}
+        <Gallery4
+          eyebrow="LIVE EVENTS & HOSTING"
+          title="Events hosted by All By Play"
+          description="Live showcases, listening rooms, and cultural gatherings curated and hosted by All By Play."
+          items={[
+            {
+              id: "event-1",
+              title: "All By Play Live Showcase",
+              description: "An intimate live music showcase bringing together indie artists, creators, and fans.",
+              href: "#events",
+              image: "/events/180c51be-9c92-40d2-8d03-c536cff7af92.jpeg",
+            },
+            {
+              id: "event-2",
+              title: "ABP Listening Session",
+              description: "Exclusive pre-release listening room and creator meetup hosted by All By Play.",
+              href: "#events",
+              image: "/events/9d045948-70bb-4dfd-824a-f51cbcded43b.jpeg",
+            },
+            {
+              id: "event-3",
+              title: "Indie Night & Creator Mixer",
+              description: "Celebrating emerging talent with live performances and community networking.",
+              href: "#events",
+              image: "/events/9d69beb6-af91-46bf-b4dd-ca8efb6d99bf.jpeg",
+            },
+            {
+              id: "event-4",
+              title: "All By Play Stage Takeover",
+              description: "High-energy live set and artist spotlight curated by the All By Play team.",
+              href: "#events",
+              image: "/events/b9f07892-1a26-4a59-b4a3-0ff740f9a47c.jpeg",
+            },
+            {
+              id: "event-5",
+              title: "Culture & Sound Gathering",
+              description: "Where music, storytelling, and creator culture collide in one room.",
+              href: "#events",
+              image: "/events/fbe06ef5-ac4a-49a1-af88-3a6b77f03c9a.jpeg",
+            },
+          ] satisfies Gallery4Item[]}
+        />
 
       </main>
 
