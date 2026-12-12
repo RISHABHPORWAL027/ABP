@@ -500,7 +500,7 @@ export default function ServicesOverviewPage() {
                 </Link>
 
                 <Link
-                  href="/#work"
+                  href="/work"
                   className="bg-transparent hover:bg-white/10 text-white border border-white/25 hover:border-white font-dmsans font-bold text-sm sm:text-base lg:text-lg min-[1440px]:text-[21.54px] min-[1440px]:leading-[32.3px] px-7 sm:px-8 xl:px-9 min-[1440px]:px-10 py-3 sm:py-3.5 xl:py-4 min-[1440px]:py-4.5 rounded-full inline-flex items-center justify-center transition-all duration-300 cursor-pointer"
                 >
                   See our work

@@ -15,14 +15,6 @@ interface TestimonialCardProps {
 
 const testimonials: TestimonialCardProps[] = [
   {
-    name: "Curtain Blue",
-    role: "Music Producer & Artist",
-    avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&auto=format&fit=crop&q=80",
-    review:
-      "Had a great one working with folks at All by Play. My campaign went well with all organic promotions and thoughtful strategies proposed by the team. Would definitely work with the team again for my next release.",
-    rating: 5,
-  },
-  {
     name: "Unnati Shah",
     role: "Independent Artist",
     avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80",
@@ -79,33 +71,33 @@ export const TestimonialsWithVerticalMarquee: React.FC = () => {
   ];
   const col2 = [
     testimonials[4],
-    testimonials[5],
     testimonials[0],
     testimonials[1],
+    testimonials[2],
     testimonials[4],
-    testimonials[5],
     testimonials[0],
     testimonials[1],
+    testimonials[2],
   ];
   const col3 = [
+    testimonials[1],
     testimonials[2],
     testimonials[3],
     testimonials[4],
-    testimonials[5],
+    testimonials[1],
     testimonials[2],
     testimonials[3],
     testimonials[4],
-    testimonials[5],
   ];
   const col4 = [
-    testimonials[1],
-    testimonials[3],
-    testimonials[5],
     testimonials[0],
+    testimonials[2],
+    testimonials[4],
     testimonials[1],
-    testimonials[3],
-    testimonials[5],
     testimonials[0],
+    testimonials[2],
+    testimonials[4],
+    testimonials[1],
   ];
 
   return (
@@ -213,9 +205,6 @@ const CardItem: React.FC<TestimonialCardProps> = ({
         <h4 className="font-sans font-extrabold text-sm text-white uppercase tracking-wide">
           {name}
         </h4>
-        <p className="font-space text-xs text-[#009082] font-bold tracking-wider uppercase">
-          {role}
-        </p>
       </div>
     </div>
   </div>
